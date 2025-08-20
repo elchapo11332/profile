@@ -1,0 +1,12 @@
+name: token-tracker
+services:
+  - name: bot
+    type: worker
+    build:
+      type: docker
+      dockerfile: Dockerfile
+    env:
+      - key: BOT_TOKEN
+        value: "YOUR_TELEGRAM_BOT_TOKEN"
+    run:
+      command: python main.py
